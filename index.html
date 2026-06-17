@@ -285,6 +285,19 @@
   .cta .hrow b{color:#fff;font-weight:600;}
   @media(prefers-reduced-motion:reduce){.cta-flag::before{animation:none;}}
 
+  /* ---------- LOGOS / ACCREDITATION ---------- */
+  .logos{margin-top:clamp(50px,7vw,90px);background:var(--card);border-radius:var(--r-xl);padding:clamp(30px,4vw,52px) clamp(24px,3.4vw,48px);}
+  .logos .lhead{margin-bottom:clamp(26px,3vw,40px);max-width:46em;}
+  .logos h3{font-weight:800;text-transform:uppercase;font-size:clamp(1.15rem,2.2vw,1.75rem);letter-spacing:-.02em;line-height:1.04;margin:6px 0 12px;color:var(--ink);}
+  .logos h3 em{font-style:normal;color:var(--green);}
+  .logos .lsub{color:var(--muted);font-size:.95rem;margin:0;}
+  .logos .lsub b{color:var(--ink);font-weight:600;}
+  .logo-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));align-items:center;gap:clamp(24px,3vw,44px);}
+  .logo-row img{height:clamp(32px,3.4vw,50px);width:auto;max-width:100%;object-fit:contain;justify-self:center;
+    filter:grayscale(1);opacity:.52;transition:filter .35s ease,opacity .35s ease,transform .35s ease;}
+  .logo-row img:hover{filter:grayscale(0);opacity:1;transform:translateY(-2px);}
+  @media(max-width:560px){.logo-row{grid-template-columns:repeat(3,1fr);gap:26px 18px;}}
+
   /* ---------- FOOTER ---------- */
   footer{margin-top:46px;display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px;padding-top:34px;border-top:1px solid var(--line);}
   footer .fb .wm{font-weight:800;font-size:1.1rem;color:var(--navy);letter-spacing:-.01em;}
@@ -651,6 +664,27 @@
         <span><b>4 Hardey Road</b>, Glen Forrest WA 6071 · behind the IGA</span>
         <span><a href="mailto:info@glenforrestdental.com.au">info@glenforrestdental.com.au</a></span>
       </div>
+    </div>
+  </section>
+
+  <!-- ACCREDITATION & HEALTH FUNDS -->
+  <section class="logos reveal" aria-label="Accreditation and health funds">
+    <div class="lhead">
+      <span class="label green">Accredited &amp; recognised</span>
+      <h3>Accredited care, <em>and the cover you already have.</em></h3>
+      <p class="lsub">A fully accredited practice and <b>preferred provider for HBF &amp; HCF</b> — with HICAPS on the spot, interest-free payment plans, Medicare &amp; the Child Dental Benefit Scheme, and Veterans' Affairs all welcome.</p>
+    </div>
+    <div class="logo-row">
+      <img src="https://www.glenforrestdental.com.au/wp-content/uploads/2014/08/ada-icon.png" alt="Australian Dental Association" loading="lazy" onerror="this.style.display='none'" />
+      <img src="https://www.glenforrestdental.com.au/wp-content/uploads/2014/08/quality-icon.png" alt="Quality Innovation Performance accredited" loading="lazy" onerror="this.style.display='none'" />
+      <img src="https://www.glenforrestdental.com.au/wp-content/uploads/2014/08/hbf-icon.png" alt="HBF preferred provider" loading="lazy" onerror="this.style.display='none'" />
+      <img src="https://www.glenforrestdental.com.au/wp-content/uploads/2014/08/hcf-icon.png" alt="HCF" loading="lazy" onerror="this.style.display='none'" />
+      <img src="https://www.glenforrestdental.com.au/wp-content/uploads/2026/03/NIB-Logo.jpg" alt="nib health funds" loading="lazy" onerror="this.style.display='none'" />
+      <img src="https://www.glenforrestdental.com.au/wp-content/uploads/2026/03/WestFund-Logo.jpg" alt="Westfund" loading="lazy" onerror="this.style.display='none'" />
+      <img src="https://www.glenforrestdental.com.au/wp-content/uploads/2017/12/CBHS-Logo-1-1.jpg" alt="CBHS Health Fund" loading="lazy" onerror="this.style.display='none'" />
+      <img src="https://www.glenforrestdental.com.au/wp-content/uploads/2014/08/medicare-icon.png" alt="Medicare and Child Dental Benefit Scheme" loading="lazy" onerror="this.style.display='none'" />
+      <img src="https://www.glenforrestdental.com.au/wp-content/uploads/2014/08/agdva-icon.png" alt="Department of Veterans' Affairs" loading="lazy" onerror="this.style.display='none'" />
+      <img src="https://www.glenforrestdental.com.au/wp-content/uploads/2017/05/dental_logo.png" alt="DentiCare interest-free payment plans" loading="lazy" onerror="this.style.display='none'" />
     </div>
   </section>
 

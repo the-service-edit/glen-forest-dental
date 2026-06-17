@@ -111,7 +111,7 @@
   .svc-all:hover{color:var(--green);}
 
   .hero-right{position:relative;border-radius:var(--r-xl);overflow:hidden;min-height:clamp(440px,52vw,640px);
-    background-image:url('https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1100&q=80');}
+    background-image:url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1100&q=80');}
   .hero-right::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,38,63,.28),rgba(21,38,63,.12) 40%,rgba(21,38,63,.42));}
   .float{position:absolute;z-index:3;}
   .glass{background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-radius:var(--pill);padding:9px 15px;
@@ -127,6 +127,26 @@
   .f-search input::placeholder{color:var(--muted);}
   .f-bl{bottom:18px;left:18px;}
   .f-br{bottom:18px;right:18px;display:flex;gap:9px;}
+
+  /* ---------- TRUST STRIP ---------- */
+  .trustbar{margin-top:14px;background:var(--card);border-radius:var(--r-xl);padding:clamp(20px,2.4vw,30px) clamp(22px,3vw,40px);
+    display:flex;flex-wrap:wrap;align-items:center;gap:14px clamp(20px,2.6vw,34px);}
+  .trustbar .tb-lead{font-weight:700;font-size:.92rem;color:var(--navy);line-height:1.35;max-width:15em;}
+  .trustbar .tb-lead em{font-style:normal;color:var(--green);}
+  .trustbar .tb-items{display:flex;flex-wrap:wrap;align-items:center;gap:12px clamp(16px,2vw,26px);margin-left:auto;}
+  .trustbar .tb{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;font-weight:500;color:var(--ink);white-space:nowrap;}
+  .trustbar .tb svg{color:var(--green);flex:0 0 auto;}
+  @media(max-width:760px){.trustbar .tb-items{margin-left:0;}.trustbar .tb{font-size:.82rem;}}
+
+  /* ---------- INLINE PULL-QUOTE ---------- */
+  .pquote{margin:clamp(54px,7vw,96px) auto;max-width:900px;text-align:center;padding:0 clamp(10px,3vw,30px);}
+  .pquote .q{font-weight:600;font-size:clamp(1.45rem,3vw,2.3rem);line-height:1.26;letter-spacing:-.02em;color:var(--ink);margin:0;}
+  .pquote .q em{font-style:normal;color:var(--green);}
+  .pquote .q::before{content:"\201C";color:var(--green-soft);}
+  .pquote .q::after{content:"\201D";color:var(--green-soft);}
+  .pquote .by{margin-top:20px;display:inline-flex;align-items:center;gap:9px;font-size:.84rem;color:var(--muted);}
+  .pquote .by b{color:var(--ink);font-weight:700;}
+  .pquote .by .gmark{font-weight:800;font-family:var(--font);}
 
   /* ---------- WHY US ---------- */
   .why{position:relative;margin-top:14px;padding:clamp(40px,6vw,90px) clamp(20px,4vw,60px);background:var(--card);border-radius:var(--r-xl);overflow:hidden;}
@@ -346,9 +366,9 @@
   <!-- HERO -->
   <section class="hero" id="top">
     <div class="card hero-left">
-      <span class="label green">Glen Forrest · Perth Hills</span>
-      <h1>Dentistry<br>that feels<br><em>calm.</em></h1>
-      <p class="sub">A family practice the Perth Hills has trusted for decades — gentle, unhurried care for people who'd rather be anywhere but the dentist.</p>
+      <span class="label green">Caring for the Perth Hills · Glen Forrest</span>
+      <h1>The dentist<br>your family<br><em>relaxes</em> with.</h1>
+      <p class="sub">Generations of Hills families have grown up in our chairs. If the dentist makes you anxious, you're exactly the kind of person we're best with — we go gently, explain everything, and never make you feel rushed.</p>
 
       <a class="gchip" href="#reviews" aria-label="4.9 stars on Google from 11 reviews">
         <span class="gstars">★★★★★</span>
@@ -359,36 +379,36 @@
 
       <div class="svc">
         <div class="svc-head">
-          <span class="label">Our treatments</span>
-          <span class="tag">7 areas of care</span>
+          <span class="label">What brings you in?</span>
+          <span class="tag">we'll take it from here</span>
         </div>
         <div class="svc-list">
           <a class="svc-item" href="#treatments">
             <span class="svc-thumb photo" style="background-image:url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=120&q=70')"></span>
-            <span class="svc-name">General &amp; preventative</span>
-            <span class="svc-meta">Everyday care</span>
-            <span class="arrow-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          </a>
-          <a class="svc-item" href="#treatments">
-            <span class="svc-thumb photo" style="background-image:url('https://images.unsplash.com/photo-1581585099522-f2f3f9a7d6c2?auto=format&fit=crop&w=120&q=70')"></span>
-            <span class="svc-name">Cosmetic &amp; whitening</span>
-            <span class="svc-meta">3 options</span>
-            <span class="arrow-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          </a>
-          <a class="svc-item" href="#treatments">
-            <span class="svc-thumb photo" style="background-image:url('https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=120&q=70')"></span>
-            <span class="svc-name">Implants, crowns &amp; bridges</span>
-            <span class="svc-meta">Restorative</span>
+            <span class="svc-name">I'm due for a check-up</span>
+            <span class="svc-meta">Check-ups &amp; cleans</span>
             <span class="arrow-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </a>
           <a class="svc-item" href="#treatments">
             <span class="svc-thumb" style="background:var(--navy)"></span>
-            <span class="svc-name">Emergency dental</span>
-            <span class="svc-meta">Same-day</span>
+            <span class="svc-name">I'm in pain right now</span>
+            <span class="svc-meta">Same-day emergency</span>
+            <span class="arrow-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="svc-item" href="#treatments">
+            <span class="svc-thumb photo" style="background-image:url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=120&q=70')"></span>
+            <span class="svc-name">My kids need a dentist</span>
+            <span class="svc-meta">Gentle family care</span>
+            <span class="arrow-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="svc-item" href="#treatments">
+            <span class="svc-thumb photo" style="background-image:url('https://images.unsplash.com/photo-1581585099522-f2f3f9a7d6c2?auto=format&fit=crop&w=120&q=70')"></span>
+            <span class="svc-name">I'm nervous about visiting</span>
+            <span class="svc-meta">We'll go slowly</span>
             <span class="arrow-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </a>
         </div>
-        <a class="svc-all" href="#treatments">View all treatments
+        <a class="svc-all" href="#treatments">See all the ways we can help
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
@@ -413,6 +433,20 @@
       <div class="float f-br">
         <a class="icon-btn" href="https://www.facebook.com/GlenForrestDentalCare/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2 0-3 1.3-3 3v2H9v3h2v6h3v-6h2.5l.5-3H14V9z"/></svg></a>
       </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <section class="trustbar reveal" aria-label="Why families trust us">
+    <span class="tb-lead">Looking after families from <em>Glen Forrest, Mundaring &amp; Darlington</em> — and right across the Hills.</span>
+    <div class="tb-items">
+      <span class="tb"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>Here for decades</span>
+      <span class="tb"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>Accredited practice</span>
+      <span class="tb"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>Same-day emergencies</span>
+      <span class="tb"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>New patients welcome</span>
+      <span class="tb"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>HICAPS on the spot</span>
+      <span class="tb"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>Interest-free payment plans</span>
+      <span class="tb"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg>Free onsite parking</span>
     </div>
   </section>
 
@@ -448,48 +482,60 @@
     </div>
   </section>
 
+  <!-- INLINE QUOTE -->
+  <figure class="pquote reveal">
+    <p class="q">If you are nervous about dentists, <em>these guys will change that for you.</em></p>
+    <figcaption class="by"><span class="gmark"><span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span></span> · <b>Karen Davey</b>, verified Google review</figcaption>
+  </figure>
+
   <!-- TREATMENTS -->
   <section class="treat" id="treatments">
-    <span class="label ey">Choose your care</span>
-    <h2><span class="on">Everyday &amp; cosmetic</span> <span class="off">/ Restorative</span></h2>
+    <span class="label ey">Start wherever you are</span>
+    <h2><span class="on">What brings you</span> <span class="off">in today?</span></h2>
     <div class="mosaic">
       <article class="tile t-general reveal">
-        <span class="tname">General<br>dentistry</span>
-        <div class="tfoot"><span class="tdesc">Check-ups, cleans &amp; gentle everyday care — mercury-free fillings only.</span>
+        <span class="tname">I'm due for<br>a check-up</span>
+        <div class="tfoot"><span class="tdesc">Check-ups, cleans and gentle everyday care — mercury-free fillings only.</span>
           <span class="arrow-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </article>
       <article class="tile t-prevent reveal">
-        <span class="tname">Preventative</span>
-        <div class="tfoot"><span class="tdesc">Keeping small problems small.</span>
+        <span class="tname">My child needs<br>a dentist</span>
+        <div class="tfoot"><span class="tdesc">Friendly, unhurried care for little ones and the whole family.</span>
           <span class="arrow-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </article>
       <article class="tile t-emergency reveal">
-        <span class="tname">Emergency<br>dental</span>
-        <div class="tfoot"><span class="tdesc">Toothache or a broken tooth? We make time to see you immediately.</span>
+        <span class="tname">I'm in pain<br>right now</span>
+        <div class="tfoot"><span class="tdesc">Toothache or a broken tooth? We keep time aside to see you the same day.</span>
           <span class="arrow-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </article>
       <article class="tile t-cosmetic reveal">
-        <span class="tname">Cosmetic<br>dentistry</span>
-        <div class="tfoot"><span class="tdesc">Veneers &amp; subtle refinements — natural results, never overdone.</span>
+        <span class="tname">I'd love to feel<br>good about my smile</span>
+        <div class="tfoot"><span class="tdesc">Veneers and subtle refinements — natural, and never overdone.</span>
           <span class="arrow-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </article>
       <article class="tile t-whitening reveal">
-        <span class="tname">Teeth<br>whitening</span>
-        <div class="tfoot"><span class="tdesc">Brighter, safely.</span>
+        <span class="tname">I'd like<br>brighter teeth</span>
+        <div class="tfoot"><span class="tdesc">Gentle, professional whitening.</span>
           <span class="arrow-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </article>
       <article class="tile t-implants greenflat reveal">
-        <span class="tname">Dental<br>implants</span>
-        <div class="tfoot"><span class="tdesc">Permanent, natural-looking replacements for missing teeth.</span>
+        <span class="tname">I've broken or<br>lost a tooth</span>
+        <div class="tfoot"><span class="tdesc">Crowns, bridges and natural-looking implants to put things right.</span>
           <span class="arrow-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </article>
       <article class="tile t-book light reveal">
-        <span class="tname">Not sure where<br>to start?</span>
-        <div class="tfoot"><span class="tdesc">Tell us what's worrying you — we'll talk it through, no pressure.</span>
+        <span class="tname">I'm nervous<br>about visiting</span>
+        <div class="tfoot"><span class="tdesc">Tell us what's worrying you and we'll talk it through first — no pressure, no judgement.</span>
           <a class="arrow-btn" href="https://www.centaurportal.com/d4w/org-1990/search?practiceID=2200" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
       </article>
     </div>
   </section>
+
+  <!-- INLINE QUOTE -->
+  <figure class="pquote reveal">
+    <p class="q">Our son was very nervous, to say the least — but the dentists and nurse were <em>fantastic with him, as patient as possible.</em></p>
+    <figcaption class="by"><span class="gmark"><span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span></span> · <b>The Schwagermann family</b>, verified Google review</figcaption>
+  </figure>
 
   <!-- POPULAR PROCEDURE -->
   <section class="popular" id="popular">
@@ -583,9 +629,9 @@
   <!-- CLOSING CTA -->
   <section class="cta" id="visit">
     <div>
-      <span class="cta-flag">No months-long waitlist — we're taking new patients now</span>
-      <h2>Seen this week,<br>not <em>next year.</em></h2>
-      <p>Most clinics are booked out for months. We're not. Book online in under a minute, or call and we'll find you a time that suits — often within days. Anxious? Just say so when you ring, and we'll take it gently from there. Care from Dr Lyndon Abreu, Dr Anh Luong and Dr Michael Khoury.</p>
+      <span class="cta-flag">Welcoming new patients — usually within days, not months</span>
+      <h2>Come in when<br>you're <em>ready.</em></h2>
+      <p>There's no long wait here. Book online in a minute, or just call for a chat and we'll find a time that suits. And if you're feeling anxious, tell us when you ring — we'll go gently from the moment you walk in. You'll be looked after by Dr Lyndon Abreu, Dr Anh Luong and Dr Michael Khoury, and the same friendly faces at reception every time.</p>
       <ul class="cta-points">
         <li>Same-day appointments kept aside for genuine emergencies</li>
         <li>Interest-free payment plans, spread over several months</li>
@@ -593,8 +639,8 @@
       </ul>
     </div>
     <div class="actions">
-      <a class="pill pill-green" href="https://www.centaurportal.com/d4w/org-1990/search?practiceID=2200" target="_blank" rel="noopener" style="justify-content:center">Book online</a>
-      <a class="pill pill-white" href="tel:0892988187" style="justify-content:center">(08) 9298 8187</a>
+      <a class="pill pill-green" href="https://www.centaurportal.com/d4w/org-1990/search?practiceID=2200" target="_blank" rel="noopener" style="justify-content:center">Book a first visit</a>
+      <a class="pill pill-white" href="tel:0892988187" style="justify-content:center">Or call for a chat · (08) 9298 8187</a>
       <div class="hours">
         <div class="hrow"><span>Mon – Wed</span><b>8:30am – 5:00pm</b></div>
         <div class="hrow"><span>Thursday</span><b>8:30am – 12:30pm</b></div>
@@ -612,7 +658,7 @@
   <footer>
     <div class="fb">
       <div class="wm">Glen Forrest Dental Care</div>
-      <p>Committed to outstanding care in a friendly, family-oriented atmosphere. Your comfort comes first — and your oral health matters to us as much as it does to you.</p>
+      <p>A friendly, down-to-earth family practice in the heart of the Perth Hills. Come as you are — nervous or not — and we'll look after you like one of our own.</p>
     </div>
     <div>
       <h5>Treatments</h5>
